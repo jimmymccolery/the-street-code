@@ -49,8 +49,22 @@ These work for a spreadsheet, a policy or a quiz:
 
 ## What I still don't know
 
+*Round two has now run. See the update below.*
+
 This was one round with 12 bugs, so a few more or fewer would change the score a lot. I didn't compare Claude's tests with a person's, so I can't say they're worse than anyone else's.
 
 The second round was due at the end of November, and I'm late. The code is packed, but the new bugs haven't been written. Until that round runs, I don't know whether the new habits work.
+
+## Update, December 26, 2026: round two
+
+I ran the second round a few hours after posting this. ChatGPT wrote 12 new bugs for the same six files, sealed the same way. **The tests caught 7 and missed 5.**
+
+That's a better score than 4 out of 12, but it doesn't prove the tests improved. With so few bugs, a gap that size could easily be luck, and a different AI wrote them.
+
+Two of the seven catches were almost the same bugs as last time, including the 80% warning. October's tests would have missed both. The tests we added afterwards caught them.
+
+The most useful miss was on the same line of code as a bug from round one. That line has two limits: total size and number of files. After round one, we tested the exact size limit and never looked at the other one. **When you fix a gap, check what's right next to it.**
+
+All five misses now have tests. This still doesn't answer whether the new habits work, because these were the same six files. For that, I'd need to test code written since October.
 
 *AI tools helped write this post, including the one that scored 4 out of 12.*
