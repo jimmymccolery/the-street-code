@@ -1,9 +1,12 @@
-# All six posts in plain words
+# All the posts in plain words
 
 *Two minutes to read. Each title links to the full story.*
 
 **[The AI's report sounded right. It wasn't.](the-ais-report-sounded-right.md)**
 AI can sound just as sure when it's wrong. One helper told me it had removed nothing, and 1,046 entries were gone. *Open the source before you act on the summary.*
+
+**[My posts about AI mistakes had AI mistakes in them](my-posts-had-ai-mistakes.md)**
+I had my old posts checked, and 127 of 199 needed a correction. One headline came from an article that never said it. *A correction is a new claim, so check that too.*
 
 **[Do AI team roles help? I tested my own idea](do-ai-team-roles-help.md)**
 I gave AIs jobs, like a pretend office. The team never clearly beat a simple vote. *Try asking one AI several times before you build a team.*

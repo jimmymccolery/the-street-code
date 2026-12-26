@@ -6,7 +6,7 @@ I'm Jimmy McColery. I teach people to use complex software, and I build software
 
 This is my notebook about what goes wrong when you work with AI, how to catch it, and what I changed afterwards. The posts are short, the numbers come from my own projects, and you don't need to write code to follow them.
 
-**Short on time?** [All six posts in plain words](posts/all-six-in-plain-words.md) takes two minutes.
+**Short on time?** [All the posts in plain words](posts/all-posts-in-plain-words.md) takes two minutes.
 
 ## Start here
 
@@ -15,6 +15,8 @@ Three confident AI reports that were wrong, and a five-minute exercise to try on
 
 ## If you're helping people use AI
 
+- **[My posts about AI mistakes had AI mistakes in them](posts/my-posts-had-ai-mistakes.md)**
+  I had 199 old posts checked, and 127 needed a correction. Here are three of the bad ones.
 - **[Do AI team roles help? I tested my own idea](posts/do-ai-team-roles-help.md)**
   I made three claims in May, then tested them. Only one held up.
 - **[Another company's AI planted 12 bugs. My tests caught 4.](posts/another-ai-planted-12-bugs.md)**
