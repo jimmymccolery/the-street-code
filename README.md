@@ -15,6 +15,8 @@ Three confident AI reports that were wrong, and a five-minute exercise to try on
 
 ## If you're helping people use AI
 
+- **[I gave AI the wrong document. It dropped the right answer.](posts/the-wrong-document.md)**
+  Three small AI models knew all 36 facts, until one bad paragraph talked them out of it.
 - **[My posts about AI mistakes had AI mistakes in them](posts/my-posts-had-ai-mistakes.md)**
   I had 199 old posts checked, and 127 needed a correction. Here are three of the bad ones.
 - **[Do AI team roles help? I tested my own idea](posts/do-ai-team-roles-help.md)**
